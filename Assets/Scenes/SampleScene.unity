@@ -1402,6 +1402,7 @@ GameObject:
   - component: {fileID: 436358034}
   - component: {fileID: 436358033}
   - component: {fileID: 436358035}
+  - component: {fileID: 436358036}
   m_Layer: 0
   m_Name: Object Spawner
   m_TagString: Untagged
@@ -1514,6 +1515,23 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &436358036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436358032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edc90cad6fd2d89478f4e16967332b28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PointLineCube
+  lineMaterial: {fileID: 2100000, guid: 871e92059ea175d4f80996cdc5e97548, type: 2}
+  lineWidth: 0.01
+  textHeightOffset: 0.05
+  textScale: 0.02
+  decimals: 2
 --- !u!1 &451820663
 GameObject:
   m_ObjectHideFlags: 0
