@@ -98,7 +98,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PointLineCube
   lineMaterial: {fileID: 2100000, guid: 871e92059ea175d4f80996cdc5e97548, type: 2}
-  lineWidth: 0.6
-  textHeightOffset: 0.3
-  textScale: 0.2
+  lineWidth: 0.019
+  textHeightOffset: 0.019
+  textScale: 0.019
   decimals: 2
